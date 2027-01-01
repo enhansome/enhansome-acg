@@ -15,11 +15,11 @@
             "id": 389984027,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-28T10:22:14Z",
-            "open_issues": 375,
+            "last_commit": "2026-12-30T10:35:06Z",
+            "open_issues": 377,
             "owner": "VOICEVOX",
             "repo": "voicevox",
-            "stars": 3354,
+            "stars": 3356,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -40,7 +40,7 @@
             "open_issues": 29,
             "owner": "CjangCjengh",
             "repo": "MoeGoe",
-            "stars": 2424,
+            "stars": 2425,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -109,7 +109,7 @@
             "open_issues": 267,
             "owner": "DIYgod",
             "repo": "DPlayer",
-            "stars": 16584,
+            "stars": 16588,
             "topics": [
               "danmaku",
               "dash",
@@ -139,7 +139,7 @@
             "open_issues": 21,
             "owner": "jabbany",
             "repo": "CommentCoreLibrary",
-            "stars": 1927,
+            "stars": 1926,
             "topics": [
               "comment",
               "comments-streaming",
@@ -222,7 +222,7 @@
             "open_issues": 5,
             "owner": "m13253",
             "repo": "danmaku2ass",
-            "stars": 621,
+            "stars": 620,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -249,7 +249,7 @@
             "open_issues": 384,
             "owner": "soimort",
             "repo": "you-get",
-            "stars": 56821,
+            "stars": 56816,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -267,10 +267,10 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-12-22T10:27:59Z",
-            "open_issues": 1071,
+            "open_issues": 1075,
             "owner": "mikf",
             "repo": "gallery-dl",
-            "stars": 21044,
+            "stars": 21079,
             "topics": [
               "danbooru",
               "deviantart",
@@ -301,7 +301,7 @@
             "open_issues": 40,
             "owner": "kanasimi",
             "repo": "work_crawler",
-            "stars": 4468,
+            "stars": 4477,
             "topics": [
               "cejs",
               "comic-downloader",
@@ -334,10 +334,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-12-26T23:01:34Z",
-            "open_issues": 451,
+            "open_issues": 452,
             "owner": "Bionus",
             "repo": "imgbrd-grabber",
-            "stars": 3266,
+            "stars": 3270,
             "topics": [
               "android",
               "booru",
@@ -390,7 +390,7 @@
             "open_issues": 110,
             "owner": "ccloli",
             "repo": "E-Hentai-Downloader",
-            "stars": 2518,
+            "stars": 2519,
             "topics": [
               "e-hentai",
               "exhentai",
@@ -415,7 +415,7 @@
             "open_issues": 0,
             "owner": "jasoneri",
             "repo": "ComicGUISpider",
-            "stars": 1151,
+            "stars": 1159,
             "topics": [
               "comic",
               "copymanga",
@@ -795,7 +795,7 @@
             "open_issues": 62,
             "owner": "nyaadevs",
             "repo": "nyaa",
-            "stars": 3406,
+            "stars": 3407,
             "topics": [
               "anime",
               "bittorrent",
@@ -917,7 +917,7 @@
             "id": 67352026,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-12-25T09:56:02Z",
+            "last_commit": "2027-01-01T13:29:07Z",
             "open_issues": 8,
             "owner": "bangumi-data",
             "repo": "bangumi-data",
@@ -938,11 +938,11 @@
             "id": 12994924,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-28T01:08:12Z",
-            "open_issues": 398,
+            "last_commit": "2026-12-30T20:57:28Z",
+            "open_issues": 399,
             "owner": "VocaDB",
             "repo": "vocadb",
-            "stars": 497,
+            "stars": 498,
             "topics": [
               "albums",
               "asp-net-core",
@@ -1053,7 +1053,7 @@
             "id": 167745427,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-17T21:59:51Z",
+            "last_commit": "2026-12-30T14:12:58Z",
             "open_issues": 1,
             "owner": "beeequeue",
             "repo": "arm-server",
@@ -1237,10 +1237,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-12-23T21:52:23Z",
-            "open_issues": 831,
+            "open_issues": 832,
             "owner": "hydrusnetwork",
             "repo": "hydrus",
-            "stars": 3324,
+            "stars": 3325,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -1257,8 +1257,8 @@
             "id": 502760,
             "language": "Ruby",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-30T03:37:10Z",
-            "open_issues": 694,
+            "last_commit": "2027-01-01T09:52:42Z",
+            "open_issues": 887,
             "owner": "danbooru",
             "repo": "danbooru",
             "stars": 2966,
@@ -1311,7 +1311,7 @@
             "id": 20473887,
             "language": "Ruby",
             "license": "ISC",
-            "last_commit": "2026-12-15T22:35:06Z",
+            "last_commit": "2026-12-31T08:01:30Z",
             "open_issues": 24,
             "owner": "moebooru",
             "repo": "moebooru",
@@ -1514,7 +1514,7 @@
             "open_issues": 59,
             "owner": "Doubiiu",
             "repo": "ToonCrafter",
-            "stars": 6215,
+            "stars": 6238,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -1535,7 +1535,7 @@
             "open_issues": 71,
             "owner": "lllyasviel",
             "repo": "Paints-UNDO",
-            "stars": 4092,
+            "stars": 4094,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -1556,7 +1556,7 @@
             "open_issues": 7,
             "owner": "Mukosame",
             "repo": "Anime2Sketch",
-            "stars": 2176,
+            "stars": 2177,
             "topics": [
               "anime",
               "comic",
@@ -1660,7 +1660,7 @@
             "open_issues": 5,
             "owner": "robbyant-research",
             "repo": "AniDoc",
-            "stars": 632,
+            "stars": 638,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -1740,7 +1740,7 @@
             "id": 349467522,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-28T14:45:23Z",
+            "last_commit": "2026-12-30T17:16:18Z",
             "open_issues": 0,
             "owner": "vaexenc",
             "repo": "hololive-fusion-generator",
@@ -1796,7 +1796,7 @@
             "open_issues": 650,
             "owner": "xinntao",
             "repo": "Real-ESRGAN",
-            "stars": 38499,
+            "stars": 38549,
             "topics": [
               "amine",
               "denoise",
@@ -1826,7 +1826,7 @@
             "open_issues": 154,
             "owner": "nagadomi",
             "repo": "waifu2x",
-            "stars": 28271,
+            "stars": 28273,
             "topics": [
               "super-resolution",
               "torch",
@@ -1851,7 +1851,7 @@
             "open_issues": 126,
             "owner": "bloc97",
             "repo": "Anime4K",
-            "stars": 21954,
+            "stars": 21962,
             "topics": [
               "anime",
               "anime-upscaling",
@@ -1886,7 +1886,7 @@
             "open_issues": 54,
             "owner": "lllyasviel",
             "repo": "style2paints",
-            "stars": 18156,
+            "stars": 18155,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -1907,7 +1907,7 @@
             "open_issues": 95,
             "owner": "AaronFeng753",
             "repo": "Waifu2x-Extension-GUI",
-            "stars": 17422,
+            "stars": 17433,
             "topics": [
               "anime",
               "anime4k",
@@ -1949,7 +1949,7 @@
             "open_issues": 17,
             "owner": "TachibanaYoshino",
             "repo": "AnimeGAN",
-            "stars": 4623,
+            "stars": 4625,
             "topics": [
               "anime-images",
               "animegan",
@@ -2018,7 +2018,7 @@
             "open_issues": 10,
             "owner": "SkyTNT",
             "repo": "anime-segmentation",
-            "stars": 892,
+            "stars": 894,
             "topics": [
               "anime",
               "segmentation"
@@ -2063,7 +2063,7 @@
             "open_issues": 0,
             "owner": "CXP-2024",
             "repo": "gpt-anime-denoise",
-            "stars": 658,
+            "stars": 665,
             "topics": []
           },
           "first_seen": "2026-12-30T04:01:40.266Z"
@@ -2116,7 +2116,7 @@
             "open_issues": 21,
             "owner": "deepghs",
             "repo": "imgutils",
-            "stars": 437,
+            "stars": 438,
             "topics": [
               "anime",
               "image-processing",
@@ -2312,7 +2312,7 @@
             "open_issues": 2,
             "owner": "kanosawa",
             "repo": "anime_face_landmark_detection",
-            "stars": 253,
+            "stars": 252,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -2507,7 +2507,7 @@
             "open_issues": 0,
             "owner": "soruly",
             "repo": "trace.moe",
-            "stars": 5052,
+            "stars": 5053,
             "topics": [
               "anime",
               "cbir",
@@ -2580,11 +2580,11 @@
             "id": 743704912,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-28T19:52:06Z",
-            "open_issues": 788,
+            "last_commit": "2027-01-01T11:16:07Z",
+            "open_issues": 793,
             "owner": "mihonapp",
             "repo": "mihon",
-            "stars": 26633,
+            "stars": 26715,
             "topics": [
               "android",
               "kotlin",
@@ -2615,7 +2615,7 @@
             "open_issues": 199,
             "owner": "seven332",
             "repo": "EhViewer",
-            "stars": 9946,
+            "stars": 9945,
             "topics": [
               "android",
               "comic",
@@ -2665,7 +2665,7 @@
             "open_issues": 69,
             "owner": "SuperMarcus",
             "repo": "NineAnimator",
-            "stars": 813,
+            "stars": 812,
             "topics": [
               "anilist",
               "anime",
@@ -2978,7 +2978,7 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-16T13:43:37Z",
-            "open_issues": 39,
+            "open_issues": 40,
             "owner": "readbeyond",
             "repo": "aeneas",
             "stars": 2883,
@@ -3206,11 +3206,11 @@
             "id": 776621,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-29T04:17:50Z",
-            "open_issues": 59,
+            "last_commit": "2026-12-31T14:54:28Z",
+            "open_issues": 60,
             "owner": "BYVoid",
             "repo": "OpenCC",
-            "stars": 10196,
+            "stars": 10204,
             "topics": [
               "chinese",
               "chinese-conversion",
@@ -3482,7 +3482,7 @@
             "open_issues": 7,
             "owner": "livliv-dev",
             "repo": "player",
-            "stars": 1822,
+            "stars": 1829,
             "topics": [
               "avatar",
               "character",
@@ -3512,7 +3512,7 @@
             "open_issues": 17,
             "owner": "tegnike",
             "repo": "aituber-kit",
-            "stars": 1156,
+            "stars": 1159,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -3848,11 +3848,11 @@
             "id": 896924279,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-30T01:13:30Z",
-            "open_issues": 288,
+            "last_commit": "2027-01-01T12:49:35Z",
+            "open_issues": 299,
             "owner": "moeru-ai",
             "repo": "airi",
-            "stars": 52710,
+            "stars": 52762,
             "topics": [
               "ai-companion",
               "ai-vtuber",
@@ -3885,7 +3885,7 @@
             "open_issues": 39,
             "owner": "cat-milk",
             "repo": "Anime-Girls-Holding-Programming-Books",
-            "stars": 22820,
+            "stars": 22822,
             "topics": [
               "anime"
             ]
@@ -3908,7 +3908,7 @@
             "open_issues": 30,
             "owner": "shitagaki-lab",
             "repo": "see-through",
-            "stars": 6514,
+            "stars": 6562,
             "topics": []
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
@@ -3929,7 +3929,7 @@
             "open_issues": 4,
             "owner": "hyz317",
             "repo": "HairDeck",
-            "stars": 1445,
+            "stars": 1480,
             "topics": []
           },
           "first_seen": "2026-11-01T11:57:21.077Z"
@@ -3950,7 +3950,7 @@
             "open_issues": 32,
             "owner": "uezo",
             "repo": "ChatdollKit",
-            "stars": 1298,
+            "stars": 1297,
             "topics": [
               "3d-model",
               "ai-companion",
@@ -3982,7 +3982,7 @@
             "open_issues": 11,
             "owner": "zeekk0",
             "repo": "OpenAmika",
-            "stars": 942,
+            "stars": 949,
             "topics": [
               "ai-companion",
               "live2d",
@@ -4012,13 +4012,34 @@
             "open_issues": 47,
             "owner": "hidefuku",
             "repo": "AnimeEffects",
-            "stars": 766,
+            "stars": 767,
             "topics": [
               "animation",
               "free-software"
             ]
           },
           "first_seen": "2026-08-28T17:37:35.281Z"
+        },
+        {
+          "node_type": "item",
+          "title": "character-3d",
+          "description": "Give your AI assistant a character illustration and get a 3D model you can edit in Blender. [中文/English/日本語]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "让 AI 助手对照角色原画制作和修正可编辑的 Blender 模型，并整理可按部件查图的建模指导手册。",
+            "homepage": null,
+            "id": 1507967295,
+            "language": "Python",
+            "license": "MPL-2.0",
+            "last_commit": "2026-12-28T12:06:20Z",
+            "open_issues": 0,
+            "owner": "CheshireMew",
+            "repo": "character-3d",
+            "stars": 602,
+            "topics": []
+          },
+          "first_seen": "2027-01-01T13:52:42.611Z"
         },
         {
           "node_type": "item",
@@ -4225,7 +4246,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:01:40.266Z",
+    "last_updated": "2027-01-01T13:52:42.611Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome technologies related to Anime, Comic and Games",
@@ -4233,8 +4254,8 @@
       "id": 55614000,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-12-08T05:57:28Z",
-      "open_issues": 34,
+      "last_commit": "2027-01-01T10:39:02Z",
+      "open_issues": 37,
       "owner": "soruly",
       "repo": "awesome-acg",
       "stars": 1489,
@@ -4244,7 +4265,7 @@
         "awesome-list"
       ]
     },
-    "original_repository_sha": "0cc922c155cd20d08b35157625dcd10b71c32855",
+    "original_repository_sha": "3e770ac79b35a43513821531313348af867a2642",
     "enhanced_repository": "enhansome/enhansome-acg",
     "enhanced_repository_description": null,
     "title": "Awesome ACG with stars"
